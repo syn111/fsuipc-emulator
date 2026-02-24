@@ -1,0 +1,11 @@
+This project includes code from the following third-party sources:
+
+- **FSUIPC SDK:**
+  - Files: `dependencies/FSUIPC_SDK/FSUIPC_User.h`, `dependencies/FSUIPC_SDK/IPCuser.c`, `dependencies/FSUIPC_SDK/IPCuser.h`
+  - Author: Peter Dowson
+  - The FSUIPC SDK license terms for redistribution are not clearly specified. Users of this code should be aware of any potential licensing restrictions.
+
+- **Falcon BMS Shared Memory Examples:**
+  - File: `dependencies/BMS_SharedMem/FlightData.h`
+  - Source: Falcon BMS 4.33
+  - The use of this header is for interoperability with Falcon BMS.

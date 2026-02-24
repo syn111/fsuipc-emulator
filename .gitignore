@@ -1,0 +1,51 @@
+# Build directories
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.ncb
+*.aps
+*.opensdf
+*.sdf
+*.log
+*.tlog
+*.plg
+*.opt
+*.bak
+*.old
+*.pdb
+*.ilk
+*.idb
+*.obj
+*.o
+*.pch
+*.lib
+*.sbr
+*.res
+*.map
+*.dep
+*.lst
+*.bsc
+*.rsp
+*.exe
+*.dll
+*.com
+*.tlb
+*.manifest
+*.ipch/
+*.db
+*.ipch
+*.iobj
+*.ipdb
+*.recipe
+
+# OS files
+ehthumbs.db
+[Tt]humbs.db
+*~
+
+# Cursor
+.cursor/
